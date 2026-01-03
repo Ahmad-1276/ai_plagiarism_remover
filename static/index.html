@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Plagiarism Remover</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>AI Plagiarism Remover</h1>
+            <p>Retain Meaning, Eliminate Detection.</p>
+        </header>
+
+        <main>
+            <div class="editor-container">
+                <div class="input-section glass-panel">
+                    <h2>Input Text</h2>
+                    <textarea id="inputText" placeholder="Paste your text here..."></textarea>
+                    <div class="char-count">0 characters</div>
+                </div>
+
+                <div class="controls">
+                    <button id="rewriteBtn" class="glow-button">
+                        <span class="btn-text">Rewrite</span>
+                        <div class="loader" id="loader"></div>
+                    </button>
+                </div>
+
+                <div class="output-section glass-panel">
+                    <h2>Rewritten Text</h2>
+                    <textarea id="outputText" readonly placeholder="Your unique text will appear here..."></textarea>
+                    
+                    <div class="stats" id="statsPanel" style="opacity: 0;">
+                        <div class="stat-item">
+                            <span class="stat-label">Semantic Similarity (Preserved)</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar semantic" style="width: 0%"></div>
+                            </div>
+                            <span class="stat-value" id="semanticScore">0%</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Plagiarism Score (Lexical)</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar lexical" style="width: 0%"></div>
+                            </div>
+                            <span class="stat-value" id="lexicalScore">0%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
