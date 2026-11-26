@@ -12,8 +12,11 @@ ENV/
 env/
 
 # Logs
-*.txt
 *.log
+
+# Databases
+*.db
+*.sqlite
 
 # IDEs
 .vscode/
